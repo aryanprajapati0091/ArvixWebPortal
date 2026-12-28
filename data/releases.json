@@ -1,16 +1,1 @@
-[
-  {
-    "id": "my7bdwa2-p2mny0",
-    "type": "os",
-    "app_name": "ArvixOS",
-    "version": "2.0",
-    "title": "ArvixOS-2.0-AMD64",
-    "url": "https://arvixos.online/downloads",
-    "platform": "Linux",
-    "size": "2.6GB",
-    "sha256": "",
-    "date": "2026-12-28",
-    "changelog": "No changelog provided for this release.",
-    "latest": true
-  }
-]
+[]
