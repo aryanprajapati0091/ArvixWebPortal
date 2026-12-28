@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arvix OS | Hardened Debian-based Linux</title>
+  <meta name="description" content="Arvix OS is a Debian-based security distribution with AppArmor, UFW, Tor Browser and zero cloud tracking.">
+  <meta name="theme-color" content="#090b12">
+  <link rel="canonical" href="https://arvixos.online/">
+  <meta property="og:title" content="Arvix OS | Hardened Debian-based Linux">
+  <meta property="og:description" content="Arvix OS is a Debian-based security distribution with AppArmor, UFW, Tor Browser and zero cloud tracking.">
+  <meta property="og:type" content="website">
+  <script>(function(){var t={orange:["#ff7a18","#ffa559","255, 122, 24","#ff4d5e","#1a0b00"],cyan:["#22d3ee","#7ce7f7","34, 211, 238","#3b82f6","#02171b"],violet:["#a78bfa","#c6b4fd","167, 139, 250","#7c5cf0","#140a2e"],rose:["#fb7185","#fda4af","251, 113, 133","#e1487a","#25040a"],emerald:["#34d399","#7ee7bd","52, 211, 153","#14a3a1","#02180f"],gold:["#facc15","#fde068","250, 204, 21","#f59e0b","#1c1500"]},k="orange";try{k=localStorage.getItem("arvix_accent")||k}catch(e){}if(!t.hasOwnProperty(k))k="orange";["--accent","--accent-light","--accent-rgb","--accent-2","--accent-ink"].forEach(function(n,i){document.documentElement.style.setProperty(n,t[k][i])});window.ARVIX_ACCENTS=t})();</script>
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=4191411e">
+  <script src="assets/js/app.js?v=4191411e" defer></script>
+</head>
+<body data-page="home">
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true"><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.400 7.800 8 9 4.600-1.200 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4M12 15v2"/></symbol><symbol id="i-wall" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9.300h18M3 14.700h18M9 4v5.300M15 9.300v5.400M9 14.700V20"/></symbol><symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M10 5.200A10 10 0 0 1 12 5c6 0 9.500 7 9.500 7a17 17 0 0 1-2.400 3.300M6.200 6.700C3.800 8.400 2.500 12 2.500 12S6 19 12 19a9 9 0 0 0 4-.900M3 3l18 18"/></symbol><symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.500 0 2-1 1.500-2-.700-1.500.200-3 2-3H18a3 3 0 0 0 3-3c0-5.500-4-10-9-10z"/><path d="M7.500 11h.010M10 7.500h.010M14.500 7.500h.010"/></symbol><symbol id="i-usb" viewBox="0 0 24 24"><path d="M12 21V3m0 0L9.500 6.500M12 3l2.500 3.500M12 17l-5-3v-3m5 3 5-3V9"/><circle cx="7" cy="9.500" r="1.500"/><rect x="15.500" y="6" width="3" height="3"/><circle cx="12" cy="21" r="1"/></symbol><symbol id="i-disc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.500"/><path d="M12 6a6 6 0 0 0-6 6"/></symbol><symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 8 4.500v9L12 21l-8-4.500v-9zM4 7.500l8 4.500 8-4.500M12 12v9"/></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5zM3 13l9 5 9-5"/></symbol><symbol id="i-terminal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M13 15h4"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0-4.500-4.500M12 15l4.500-4.500M4 20h16"/></symbol><symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m0 0L7.500 8.500M12 4l4.500 4.500M4 20h16"/></symbol><symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 5V4H5a1 1 0 0 0-1 1v10h1"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.010"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol><symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m0 0-6-6m6 6-6 6"/></symbol><symbol id="i-back" viewBox="0 0 24 24"><path d="M20 12H4m0 0 6-6m-6 6 6 6"/></symbol><symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m0 0-6 6m6-6 6 6"/></symbol><symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="10" y="10" width="4" height="4"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol><symbol id="i-ram" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="9" rx="1"/><path d="M7 10v3M11 10v3M15 10v3M6 16v3M10 16v3M14 16v3M18 16v3"/></symbol><symbol id="i-drive" viewBox="0 0 24 24"><path d="M4 13 6.500 5h11L20 13"/><rect x="4" y="13" width="16" height="6" rx="2"/><path d="M8 16h.010M12 16h4"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2.500"/><path d="M11 18h2"/></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18-3-3-3-15 0-18z"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="m3 11 9-8 9 8M5 10v10h14V10"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.700 5.600 6.100.900-4.400 4.300 1 6.100-5.400-2.900-5.400 2.900 1-6.100-4.400-4.300 6.100-.900z"/></symbol><symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14-4.500L4 9m0-5v5h5M4 13a8 8 0 0 0 14 4.500L20 15m0 5v-5h-5"/></symbol><symbol id="i-logout" viewBox="0 0 24 24"><path d="M10 4H5v16h5M14 8l4 4-4 4M18 12H9"/></symbol></svg>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="index.html" aria-label="Arvix OS home"><img src="assets/images/logo.webp" data-fallback="assets/images/logo.svg" alt="Arvix OS logo" width="34" height="34"><span>Arvix OS</span></a>
+      <div class="accents" role="group" aria-label="Accent color">
+        <button type="button" data-accent="orange" aria-label="Orange accent" title="Orange" aria-pressed="false"></button>
+        <button type="button" data-accent="cyan" aria-label="Cyan accent" title="Cyan" aria-pressed="false"></button>
+        <button type="button" data-accent="violet" aria-label="Violet accent" title="Violet" aria-pressed="false"></button>
+        <button type="button" data-accent="rose" aria-label="Rose accent" title="Rose" aria-pressed="false"></button>
+        <button type="button" data-accent="emerald" aria-label="Emerald accent" title="Emerald" aria-pressed="false"></button>
+        <button type="button" data-accent="gold" aria-label="Gold accent" title="Gold" aria-pressed="false"></button>
+      </div>
+      <button type="button" class="btn btn-sm menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><svg class="icon i-menu" aria-hidden="true"><use href="#i-menu"></use></svg></button>
+      <nav class="nav-links" id="nav-links" aria-label="Main">
+        <a href="index.html" aria-current="page"><svg class="icon i-home" aria-hidden="true"><use href="#i-home"></use></svg>Home</a>
+        <a href="downloads.html"><svg class="icon i-download" aria-hidden="true"><use href="#i-download"></use></svg>Downloads</a>
+        <a href="suite.html"><svg class="icon i-phone" aria-hidden="true"><use href="#i-phone"></use></svg>ArvixSuite</a>
+        <a href="about.html"><svg class="icon i-info" aria-hidden="true"><use href="#i-info"></use></svg>About</a>
+        <a href="contact.html"><svg class="icon i-mail" aria-hidden="true"><use href="#i-mail"></use></svg>Contact</a>
+        <a class="nav-git" href="https://github.com/aryanprajapati0091" target="_blank" rel="noopener noreferrer"><svg class="icon i-code" aria-hidden="true"><use href="#i-code"></use></svg>GitHub</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="badge" id="hero-badge">Security-focused Linux</span>
+          <h1 aria-label="Arvix OS. Security without compromise."><b aria-hidden="true"><em>A</em><em>r</em><em>v</em><em>i</em><em>x</em><em> </em><em>O</em><em>S</em></b><span aria-hidden="true">Security without compromise.</span></h1>
+          <p class="lead">A hardened Debian-based system with AppArmor, UFW and Tor Browser ready from the first boot.</p>
+          <div class="actions">
+            <a class="btn btn-primary" id="hero-cta" href="downloads.html"><svg class="icon i-download" aria-hidden="true"><use href="#i-download"></use></svg><span id="hero-cta-text">Visit Downloads</span></a>
+            <a class="btn" href="suite.html"><svg class="icon i-phone" aria-hidden="true"><use href="#i-phone"></use></svg>ArvixSuite</a>
+            <a class="btn" href="https://github.com/aryanprajapati0091" target="_blank" rel="noopener noreferrer"><svg class="icon i-code" aria-hidden="true"><use href="#i-code"></use></svg>GitHub</a>
+          </div>
+          <ul class="trust"><li><svg class="icon i-lock" aria-hidden="true"><use href="#i-lock"></use></svg>Zero cloud tracking</li><li><svg class="icon i-usb" aria-hidden="true"><use href="#i-usb"></use></svg>Live USB session</li><li><svg class="icon i-shield" aria-hidden="true"><use href="#i-shield"></use></svg>SHA-256 verification</li></ul>
+        </div>
+        <div class="terminal">
+          <div class="terminal-bar"><i></i><i></i><i></i><span>arvix@live: ~</span></div>
+          <div class="terminal-body">
+            <div class="orbit"><svg viewBox="0 0 160 160" aria-hidden="true"><circle cx="80" cy="80" r="76"></circle><circle cx="80" cy="80" r="64"></circle></svg><img class="emblem" src="assets/images/logo.webp" data-fallback="assets/images/logo.svg" alt="Arvix OS logo" width="92" height="92"></div>
+            <dl><dt>os</dt><dd>Arvix OS</dd><dt>base</dt><dd>Debian, hardened</dd><dt>mac</dt><dd>AppArmor</dd><dt>firewall</dt><dd>UFW defaults</dd><dt>privacy</dt><dd>Tor Browser</dd><dt>installer</dt><dd>Calamares</dd><dt>tracking</dt><dd>none</dd><dt>release</dt><dd id="term-release">awaiting first build</dd></dl>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap" aria-label="Release statistics">
+      <div class="stats" data-reveal>
+        <div><span class="ico"><svg class="icon i-disc" aria-hidden="true"><use href="#i-disc"></use></svg></span><strong id="stat-os">0</strong><span>Arvix OS builds</span></div>
+        <div><span class="ico"><svg class="icon i-phone" aria-hidden="true"><use href="#i-phone"></use></svg></span><strong id="stat-apk">0</strong><span>ArvixSuite apps</span></div>
+        <div><span class="ico"><svg class="icon i-box" aria-hidden="true"><use href="#i-box"></use></svg></span><strong id="stat-total">0</strong><span>Total releases</span></div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="wrap"><div class="section-head" data-reveal><p class="eyebrow">Features</p><h2>Built to protect</h2></div><div class="grid grid-4"><article class="card lift glow" data-reveal><span class="ico"><svg class="icon i-layers" aria-hidden="true"><use href="#i-layers"></use></svg></span><h3>Hardened Debian</h3><p class="muted">A stable, trusted base tightened for security work.</p></article><article class="card lift glow" data-reveal><span class="ico"><svg class="icon i-shield" aria-hidden="true"><use href="#i-shield"></use></svg></span><h3>AppArmor</h3><p class="muted">Mandatory access control keeps programs confined.</p></article><article class="card lift glow" data-reveal><span class="ico"><svg class="icon i-wall" aria-hidden="true"><use href="#i-wall"></use></svg></span><h3>UFW Firewall</h3><p class="muted">Sensible firewall defaults from the first boot.</p></article><article class="card lift glow" data-reveal><span class="ico"><svg class="icon i-eye-off" aria-hidden="true"><use href="#i-eye-off"></use></svg></span><h3>Tor Browser</h3><p class="muted">Pre-installed for private browsing.</p></article><article class="card lift glow" data-reveal><span class="ico"><svg class="icon i-palette" aria-hidden="true"><use href="#i-palette"></use></svg></span><h3>Signature Boot</h3><p class="muted">Custom GRUB menu and Plymouth splash.</p></article><article class="card lift glow" data-reveal><span class="ico"><svg class="icon i-usb" aria-hidden="true"><use href="#i-usb"></use></svg></span><h3>ArvixLive</h3><p class="muted">Try the full system from a USB drive.</p></article><article class="card lift glow" data-reveal><span class="ico"><svg class="icon i-disc" aria-hidden="true"><use href="#i-disc"></use></svg></span><h3>Calamares</h3><p class="muted">A clear, guided installation.</p></article><article class="card lift glow" data-reveal><span class="ico"><svg class="icon i-lock" aria-hidden="true"><use href="#i-lock"></use></svg></span><h3>Zero Tracking</h3><p class="muted">No cloud tracking.</p></article></div></div>
+    </section>
+    <section class="section">
+      <div class="wrap"><div class="section-head" data-reveal><p class="eyebrow">Showcase</p><h2>Inside Arvix OS</h2></div>
+        <div data-reveal>
+          <div class="slider-track" id="slider" tabindex="0" aria-label="Feature showcase">
+          <article class="slide" aria-label="01 of 04">
+            <div><span class="slide-num">01</span><p class="eyebrow">Foundation</p><h3>Debian Hardened Foundation</h3><p class="muted">A stable base for security work and daily use.</p><ul><li><svg class="icon i-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>APT package management</li><li><svg class="icon i-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>Hardened defaults</li><li><svg class="icon i-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>No cloud tracking</li></ul></div>
+            <div class="slide-art" aria-hidden="true"><svg class="icon i-layers" aria-hidden="true"><use href="#i-layers"></use></svg></div>
+          </article>
+          <article class="slide" aria-label="02 of 04">
+            <div><span class="slide-num">02</span><p class="eyebrow">Defense layer</p><h3>AppArmor, UFW and Tor</h3><p class="muted">Confine programs, filter traffic and browse privately.</p><ul><li><svg class="icon i-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>AppArmor access control</li><li><svg class="icon i-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>UFW firewall defaults</li><li><svg class="icon i-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>Tor Browser included</li></ul></div>
+            <div class="slide-art" aria-hidden="true"><svg class="icon i-shield" aria-hidden="true"><use href="#i-shield"></use></svg></div>
+          </article>
+          <article class="slide" aria-label="03 of 04">
+            <div><span class="slide-num">03</span><p class="eyebrow">Boot and install</p><h3>GRUB, Plymouth and Calamares</h3><p class="muted">One polished look from boot menu to desktop.</p><ul><li><svg class="icon i-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>Custom GRUB and Plymouth</li><li><svg class="icon i-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>ArvixLive session</li><li><svg class="icon i-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>Guided installer</li></ul></div>
+            <div class="slide-art" aria-hidden="true"><svg class="icon i-disc" aria-hidden="true"><use href="#i-disc"></use></svg></div>
+          </article>
+          <article class="slide" aria-label="04 of 04">
+            <div><span class="slide-num">04</span><p class="eyebrow">Companions</p><h3>ArvixSuite Companion APKs</h3><p class="muted">Standalone Android apps to pick and choose.</p><ul><li><svg class="icon i-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>One APK per app</li><li><svg class="icon i-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>SHA-256 checks</li><li><svg class="icon i-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>Release changelogs</li></ul></div>
+            <div class="slide-art" aria-hidden="true"><svg class="icon i-phone" aria-hidden="true"><use href="#i-phone"></use></svg></div>
+          </article>
+          </div>
+          <div class="slider-controls">
+            <button type="button" class="btn btn-icon" id="prev" aria-label="Previous slide"><svg class="icon i-back" aria-hidden="true"><use href="#i-back"></use></svg></button>
+            <div class="dots" id="dots"></div>
+            <button type="button" class="btn btn-icon" id="next" aria-label="Next slide"><svg class="icon i-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="wrap"><div class="section-head" data-reveal><p class="eyebrow">Requirements</p><h2>What you need</h2></div><div class="grid grid-4"><article class="card lift glow" data-reveal><span class="ico"><svg class="icon i-cpu" aria-hidden="true"><use href="#i-cpu"></use></svg></span><p class="eyebrow">Processor</p><h3>64-bit x86_64</h3><p class="muted">Dual-core or better</p></article><article class="card lift glow" data-reveal><span class="ico"><svg class="icon i-ram" aria-hidden="true"><use href="#i-ram"></use></svg></span><p class="eyebrow">Memory</p><h3>4 GB RAM</h3><p class="muted">8 GB recommended</p></article><article class="card lift glow" data-reveal><span class="ico"><svg class="icon i-drive" aria-hidden="true"><use href="#i-drive"></use></svg></span><p class="eyebrow">Storage</p><h3>25 GB free</h3><p class="muted">50 GB recommended</p></article><article class="card lift glow" data-reveal><span class="ico"><svg class="icon i-usb" aria-hidden="true"><use href="#i-usb"></use></svg></span><p class="eyebrow">Boot media</p><h3>8 GB USB</h3><p class="muted">For live boot or install</p></article></div></div>
+    </section>
+    <section class="section">
+      <div class="wrap"><div class="section-head" data-reveal><p class="eyebrow">Install</p><h2>Three steps</h2></div>
+        <div class="grid grid-3 steps">
+          <article class="card glow step" data-reveal><div class="step-top"><span class="ico"><svg class="icon i-shield" aria-hidden="true"><use href="#i-shield"></use></svg></span><span class="step-num">01</span></div><h3>Verify</h3><p class="muted">Match the SHA-256 shown on Downloads.</p><code class="cmd">sha256sum arvix-os.iso</code></article>
+          <article class="card glow step" data-reveal><div class="step-top"><span class="ico"><svg class="icon i-usb" aria-hidden="true"><use href="#i-usb"></use></svg></span><span class="step-num">02</span></div><h3>Flash</h3><p class="muted">Replace sdX with your USB device. This erases it.</p><code class="cmd">sudo dd if=arvix-os.iso of=/dev/sdX bs=4M status=progress conv=fsync</code></article>
+          <article class="card glow step" data-reveal><div class="step-top"><span class="ico"><svg class="icon i-disc" aria-hidden="true"><use href="#i-disc"></use></svg></span><span class="step-num">03</span></div><h3>Install</h3><p class="muted">Boot from USB, open ArvixLive and run the installer.</p><code class="cmd">ArvixLive &rarr; Calamares</code></article>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="wrap"><div class="section-head" data-reveal><p class="eyebrow">Ecosystem</p><h2>Desktop and mobile</h2></div>
+        <div class="grid grid-2">
+        <article class="card lift glow preview" data-reveal>
+          <div class="preview-media"><span class="preview-mark"><svg class="icon i-terminal" aria-hidden="true"><use href="#i-terminal"></use></svg><b>Arvix OS</b></span><img src="assets/images/arvixos-preview.webp" data-optional alt="Arvix OS preview"></div>
+          <div class="preview-body"><h3>Arvix OS</h3><p class="muted">The security-focused desktop system.</p><a class="btn" href="downloads.html">Get the ISO<svg class="icon i-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></a></div>
+        </article>
+        <article class="card lift glow preview" data-reveal>
+          <div class="preview-media"><span class="preview-mark"><svg class="icon i-phone" aria-hidden="true"><use href="#i-phone"></use></svg><b>ArvixSuite</b></span><img src="assets/images/arvixsuite-preview.webp" data-optional alt="ArvixSuite preview"></div>
+          <div class="preview-body"><h3>ArvixSuite</h3><p class="muted">Companion apps for Android.</p><a class="btn" href="suite.html">Browse APKs<svg class="icon i-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></a></div>
+        </article>
+        </div>
+      </div>
+    </section>
+    <section class="wrap">
+      <div class="banner" data-reveal>
+        <span class="ico big"><svg class="icon i-code" aria-hidden="true"><use href="#i-code"></use></svg></span>
+        <div><h2>Open source on GitHub</h2><p>Follow development and report issues.</p></div>
+        <a class="btn btn-primary" href="https://github.com/aryanprajapati0091" target="_blank" rel="noopener noreferrer">Open GitHub<svg class="icon i-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-brand"><img src="assets/images/logo.webp" data-fallback="assets/images/logo.svg" alt="Arvix OS logo" width="40" height="40"><div><strong>Arvix OS</strong><span>Hardened. Private. Yours.</span></div></div>
+      <nav aria-label="Footer"><a href="downloads.html">Downloads</a><a href="suite.html">ArvixSuite</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="https://github.com/aryanprajapati0091" target="_blank" rel="noopener noreferrer"><svg class="icon i-code" aria-hidden="true"><use href="#i-code"></use></svg>GitHub</a></nav>
+      <p>&copy; <span id="year"></span> Arvix OS</p>
+    </div>
+  </footer>
+  <button type="button" class="to-top" id="to-top" aria-label="Back to top"><svg class="icon i-up" aria-hidden="true"><use href="#i-up"></use></svg></button>
+</body>
+</html>
