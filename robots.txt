@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /manage.html
+Sitemap: https://arvixos.online/sitemap.xml
